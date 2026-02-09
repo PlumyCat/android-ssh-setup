@@ -1,0 +1,28 @@
+# SSH keys (ne jamais commiter de clés privées !)
+*.pem
+*.key
+id_*
+!id_*.pub.example
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.sublime-*
+
+# Test files
+test-*
+ssh-test-*.txt
